@@ -1,0 +1,31 @@
+Python is a high-level programming language used for web development, machine learning, artificial intelligence, automation, and data analysis.
+
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn from data without being explicitly programmed.
+
+Artificial Intelligence (AI) is the simulation of human intelligence by machines. AI includes Machine Learning, Deep Learning, Natural Language Processing, and Computer Vision.
+
+Deep Learning is a subset of Machine Learning that uses neural networks with multiple hidden layers.
+
+LangChain is an open-source framework used to build applications powered by Large Language Models (LLMs). It provides tools for document loading, text splitting, embeddings, vector databases, prompt templates, memory, and chains.
+
+FAISS (Facebook AI Similarity Search) is a vector database used for storing embeddings and performing fast similarity searches.
+
+Embeddings are numerical vector representations of text that capture semantic meaning. Similar texts have similar embeddings.
+
+Sentence Transformers convert text into dense vector embeddings suitable for semantic search.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with Large Language Models. It retrieves relevant documents from a knowledge base and sends them as context to the LLM before generating an answer.
+
+OpenAI GPT models are Large Language Models capable of understanding and generating human-like text.
+
+Vector databases store embeddings instead of raw text. During a query, the user's question is converted into an embedding, and the database retrieves the most similar chunks.
+
+A chunk is a small piece of a larger document. Chunking improves retrieval quality by splitting large documents into manageable pieces.
+
+RecursiveCharacterTextSplitter splits text into overlapping chunks while preserving context between chunks.
+
+The chunk size determines the maximum number of characters in each chunk, while chunk overlap preserves context between adjacent chunks.
+
+The retriever searches the vector database and returns the top matching document chunks based on semantic similarity.
+
+The LLM receives the retrieved chunks along with the user's question and generates an answer based on the provided context.
