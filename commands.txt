@@ -1,0 +1,17 @@
+C:\Users\heyan\OneDrive\Documents\Perfect Encode Python\rag_working> python -m venv venv
+ 
+venv\Scripts\activate
+ 
+python -m pip install --upgrade pip
+ 
+pip install fastapi
+pip install uvicorn
+pip install python-dotenv
+pip install langchain==0.3.27
+pip install langchain-community==0.3.27
+pip install langchain-openai==0.3.28
+pip install langchain-core==0.3.72
+pip install langchain-text-splitters==0.3.9
+pip install faiss-cpu
+pip install sentence-transformers
+pip install openai
