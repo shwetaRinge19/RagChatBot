@@ -16,3 +16,4 @@ tiktoken
 pypdf
 jinja2
 python-dotenv
+langchain-classic
